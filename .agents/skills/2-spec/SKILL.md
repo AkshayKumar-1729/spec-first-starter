@@ -166,7 +166,7 @@ Do not start building yet.
 ## Fix mode
 
 1. Get the newest save points: `git pull --no-rebase --no-edit`.
-2. Find the review: `gh issue list --state all --search "Spec review in:title"`
+2. Find the review: `gh issue list --state all --limit 50`. Read the issue whose title starts with "Spec review".
 3. Read it with its comments: `gh issue view NUMBER --comments`
 4. If `gh` fails, ask the student to paste the review from their phone.
 5. If the newest verdict is GO, say: "Your review says GO. You can type /3-plan. Do you still want to change the spec?"

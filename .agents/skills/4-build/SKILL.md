@@ -10,7 +10,7 @@ You build one part. The tester tests it on a phone. Then you build the next part
 ## 1. Before the first part in this chat
 
 1. Get the newest save points: `git pull --no-rebase --no-edit`.
-2. Check the review says GO: `gh issue list --state all --search "Spec review in:title"`
+2. Check the review says GO: `gh issue list --state all --limit 50`. Read the title that starts with "Spec review".
    - FIX FIRST or no review: stop. Say what to do (type /2-spec, or wait for the review).
    - If `gh` fails, ask: "What does the title of your review issue say?"
 3. Read SPEC.md, TASKS.md and the handoff note at the top of TASKS.md.
@@ -32,7 +32,7 @@ You build one part. The tester tests it on a phone. Then you build the next part
 2. Follow the app rules in AGENTS.md section 5. In short:
    - Only `index.html`, `style.css` and `app.js` in the root folder. Plain HTML, CSS and JavaScript.
    - Save data in `localStorage` under one key named after the app.
-   - Opening the app with `?reset=1` removes that key, then reloads without `?reset=1`.
+   - When the address has `reset=1`, the app removes that key before it reads it. Then it cleans the address. No reload.
    - Every button and input has a visible text label.
    - Works on a phone screen 390 pixels wide.
 3. Do not open the browser. It uses a lot of credits.
@@ -75,19 +75,20 @@ Part 2 is saved and sent.
 ## 6. The shape of TESTER.md
 
 Rewrite TESTER.md after every push. Use this shape. Fill in the real part, checks and live site. Write the checks as steps for a phone.
+Put the part number in every link (`?part=2`, `?reset=1&part=2`). Phones keep old pages for up to 10 minutes. A new link always gets the newest version.
 
 ```
 # TESTER.md: test Part 2
 
 ## 1. Wait for Part 2
 
-1. Open the live site: https://owner.github.io/repo/
+1. Open the live site: https://owner.github.io/repo/?part=2
 2. Look at the bottom of the page. Wait until it says **Part 2**.
 3. It takes about 1 minute after the push. Pull down to refresh the page.
 
 ## 2. Start clean
 
-Open this link to clear old data: https://owner.github.io/repo/?reset=1
+Before each check, open this link. It clears old data: https://owner.github.io/repo/?reset=1&part=2
 
 ## 3. Do these checks
 

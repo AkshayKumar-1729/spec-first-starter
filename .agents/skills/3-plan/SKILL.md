@@ -10,7 +10,7 @@ You split the spec into small parts. Each part works from start to end. You writ
 ## 1. Check the review says GO
 
 1. Get the newest save points: `git pull --no-rebase --no-edit`.
-2. Find the review: `gh issue list --state all --search "Spec review in:title"`
+2. Find the review: `gh issue list --state all --limit 50`. Read the title that starts with "Spec review".
 3. If the title says **GO**: go on.
 4. If the title says **FIX FIRST**: stop. Say: "Your review says FIX FIRST. Type /2-spec and say 'read my review and help me fix it'."
 5. If there is no review yet: stop. Say: "There is no review yet. Akshay will post it soon. Watch your phones."

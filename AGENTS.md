@@ -60,7 +60,7 @@ The team does the steps in this order. Each step is a skill. The students start 
 - No API keys, passwords or secrets, ever. This repo is public. People copy secrets from public repos within minutes.
 - Mobile first. The app must work well on a phone screen 390 pixels wide.
 - Every button and input has a visible text label. No buttons with only an icon. This helps people and the browser agent.
-- **Reset hook:** when the page opens with `?reset=1` in the address, remove the app's saved data, then reload the page without `?reset=1`.
+- **Reset hook:** when the address has `reset=1` in it (like `?reset=1&part=2`), remove the app's saved data before the app reads it. Then clean the address with `history.replaceState(null, '', location.pathname)`. Do not reload the page.
 - **Version footer:** the bottom of `index.html` shows `Part N` (the newest finished part). Example: `<footer id="version">Part 2</footer>`.
 - **Fresh files:** load the files as `style.css?v=N` and `app.js?v=N`. Change N to the same part number in every part. Then phones do not show old files.
 - You decide the screens and the layout. The students think in features, actions and results.

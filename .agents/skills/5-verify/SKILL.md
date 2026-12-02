@@ -29,7 +29,7 @@ If you test an old version, you get false failures. So check the footer first, w
 
 1. Open the browser at phone size: 390 pixels wide, 844 pixels high.
 2. For each check in SPEC.md:
-   1. Open `https://owner.github.io/REPO/?reset=1` so the app starts empty.
+   1. Open `https://owner.github.io/REPO/?reset=1&check=1` so the app starts empty. Use the check's number in the address, so every check gets a fresh page.
    2. Do the "Start" steps using the app.
    3. Do the "Do" step.
    4. Compare what you see with "See". Pass only if it matches.
