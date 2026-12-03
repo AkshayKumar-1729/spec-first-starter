@@ -33,7 +33,7 @@ The team turns their Idea Card into SPEC.md. You ask. They answer. You write dow
 
 ### 1. The Idea Card
 
-1. Say: "Paste your Idea Card here. It is the card you wrote on the phone."
+1. Say: "Paste your Idea Card here. It is the card from the phone."
 2. Say it back in this shape:
 
 ```
