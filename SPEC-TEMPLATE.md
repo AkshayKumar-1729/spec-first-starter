@@ -20,9 +20,10 @@
 
 > Where is the person? What are they doing? How much time do they have? Example: "On her phone, walking out of class, in less than 10 seconds."
 
-## 3. Features (at most 3)
+## 3. Features (most important first)
 
 > What can the app do that paper cannot? Use your Power list from the Idea Card. Each feature is one short line.
+> 3 is a good size for today. More is fine, but building takes longer. The last ones move to "Later" if time runs out.
 
 1.
 2.

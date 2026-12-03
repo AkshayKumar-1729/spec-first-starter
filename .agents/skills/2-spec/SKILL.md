@@ -42,11 +42,11 @@ Here is what I understood:
 - Person: ...
 - Pain: ...
 - Paper: ...
-- Features (at most 3): 1. ... 2. ... 3. ...
+- Features (most important first): 1. ... 2. ... 3. ...
 Is this right? Say yes, or tell me what to change.
 ```
 
-3. If there are more than 3 features, ask: "Which 3 matter most to [Person]?" The others go to Later.
+3. If there are more than 3 features, say once: "3 is a good size for today. More features take longer to build." Let the team decide. Ask them to put the features in order, most important first.
 4. If the idea needs a login, a server, sharing between users, an API key, or alerts while the app is closed, explain the limits:
    "Today's app works on one phone. It saves on that phone only. It has no login and no server. It cannot send alerts when it is closed, but it can show what is due when you open it."
    Then ask: "What would a version for one person on one phone look like?"
@@ -126,20 +126,20 @@ Tell me when all the changes are done.
 
 2. If they cannot type in the file, say: "Tell me the exact change in your own words. I will type it."
 3. When they are done, read SPEC.md again. Keep their changes.
-4. If a change breaks a blocker in RUBRIC.md (for example, a 4th feature), say so kindly.
+4. If a change breaks a blocker in RUBRIC.md (for example, a check nobody can test), say so kindly.
 
 ### 10. Self-check
 
 1. Read RUBRIC.md.
-2. Answer the 5 self-check questions. Show the result like this:
+2. Answer the 4 self-check questions. Then note the number of features. Show the result like this:
 
 ```
 Self-check:
 1. One person, one phone, no login, no server: yes
-2. 3 features or fewer: yes
-3. At least 3 checks with Start, Do and See: yes
-4. A stranger can do each check: no. Check 2 says "See: it works". What exactly would you see?
-5. A "Not doing" list: yes
+2. At least 3 checks with Start, Do and See: yes
+3. A stranger can do each check: no. Check 2 says "See: it works". What exactly would you see?
+4. A "Not doing" list: yes
+Features: 4, in order. (3 is a good size. The 4th may move to Later if time runs out.)
 ```
 
 3. Help the team fix every "no".

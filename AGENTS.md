@@ -70,7 +70,8 @@ The team does the steps in this order. Each step is a skill. The students start 
 
 - SPEC.md is the boss. Build only what SPEC.md says.
 - If a student asks for something that is not in SPEC.md, stop. Ask: "This is not in SPEC.md yet. Add it to SPEC.md first?"
-- The app has at most 3 features. A 4th feature goes to the "Later" list in SPEC.md.
+- We suggest 3 features. The team may choose more. Then say once that building takes longer, and let them decide.
+- Features are listed most important first. Build them in that order. If time runs out, the last ones move to "Later".
 - Never invent spec content. If the team did not say it, write `[TO DECIDE]` and ask them.
 - An agent that fills gaps with its own guesses is vibe coding. Do not do it.
 

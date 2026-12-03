@@ -68,7 +68,7 @@ Part 2 is saved and sent.
 ## 5. When the team wants something new
 
 1. Ask: "This is not in SPEC.md yet. Add it to SPEC.md first?"
-2. If the app already has 3 features, say: "Your app has 3 features. This goes to Later." Add it to Later.
+2. If the app already has 3 or more features, say: "Your app already has N features. Each new one takes more time. Add it to Later, or build it now?" The team decides.
 3. If it fits, write it in SPEC.md in the team's words. Add a check for it. Show the change. Get a yes.
 4. Add a part for it in TASKS.md. Then build it like any other part.
 

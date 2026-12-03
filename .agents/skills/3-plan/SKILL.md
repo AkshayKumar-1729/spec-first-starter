@@ -23,10 +23,10 @@ You split the spec into small parts. Each part works from start to end. You writ
 
 ## 3. Write the parts
 
-Use this order. Use at most 5 parts.
+Use this order.
 
 - **Part 1: the main view.** The app opens. It shows the team's sample data from "What the app remembers". It has the look and feel from SPEC.md. The team sees a win within 10 minutes.
-- **Parts 2 to 4: one feature each.** Each part works from start to end, including saving. Use the order of the story of use.
+- **Then one part for each feature.** Each part works from start to end, including saving. Follow the order of the Features list in SPEC.md, most important first.
 - **Last part: edge cases.** Everything from the "Edge cases" section.
 
 Rules:
